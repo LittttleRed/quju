@@ -205,8 +205,8 @@ npm run start:dev
 
 首次启动本地 MySQL 时会自动写入两个开发用户：
 
-- `0b4f0f8f-6f7f-4b9a-a4fb-8f72dfb94c01`：普通用户 `dev-user@quju.local`
-- `dbf5d1b7-a3af-4f42-a3bb-a4cbcc2ce9b2`：商家用户 `merchant-dev@quju.local`
+- `0b4f0f8f-6f7f-4b9a -a4fb-8f72dfb94c01`：普通用户 `dev-user@quju.local`
+- `dbf5d1b7-a3af-4f42 -a3bb-a4cbcc2ce9b2`：商家用户 `merchant-dev@quju.local`
 
 生成默认开发用户 Token：
 
@@ -217,7 +217,7 @@ npm run auth:token
 为指定用户生成 Token：
 
 ```bash
-npm run auth:token -- --userId dbf5d1b7-a3af-4f42-a3bb-a4cbcc2ce9b2
+npm run auth:token -- --userId dbf5d1b7-a3af -4f42-a3bb-a4cbcc2ce9b2
 ```
 
 ## 默认开发库重建流程
