@@ -217,7 +217,7 @@ npm run auth:token
 为指定用户生成 Token：
 
 ```bash
-npm run auth:token -- --userId dbf5d1b7-a3af -4f42-a3bb-a4cbcc2ce9b2
+npm run auth:token -- --userId <uuid>
 ```
 
 ## 默认开发库重建流程
